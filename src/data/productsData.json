@@ -1,0 +1,204 @@
+[
+  {
+    "id": "waterproof-retractable-awning",
+    "title": "Waterproof Retractable Awning",
+    "short": "Premium retractable shading solution for balconies, cafés, hotels & poolside shelters.",
+    "description": "The Waterproof Retractable Awning is a premium shading solution engineered for residential, commercial, and hospitality applications. It offers sun protection, rainproofing, and controlled ventilation with a sleek retractable system that enhances both aesthetics and functionality.",
+    "specs": [
+      "Projection: 1.5–5.0 m (customizable)",
+      "Width: 2.0–15.0 m (modular)",
+      "Mounting height: min. 2.5 m; Adjustable tilt 0°–45°",
+      "Fabric: PVC-coated polyester (550–850 GSM) or acrylic (300–400 GSM); 100% waterproof; UPF 50+",
+      "Frame: Powder-coated/anodized aluminium (6063 T6); stainless steel 304/316 fasteners",
+      "Operation: Manual crank or motorized (Somfy/Nice); optional wind/sun/rain sensors",
+      "Accessories: LED lighting, valance, side panels, vertical drop screens",
+      "Service life: Fabric 5–10 years; frame 15–20 years"
+    ],
+    "images": [
+      "/Images/awning-sample.jpg",
+      "/Images/awningscanopies.png"
+    ],
+    "gallery": [
+      "/Images/awningscanopies.png",
+      "/Images/stylishawningshadecanopies.png"
+    ],
+    "catalogue": "/ProductsCatalogue/awning-catalogue.pdf"
+  },
+  {
+    "id": "fixed-canopy-awning",
+    "title": "Fixed Canopy Awnings",
+    "short": "Permanent canopy awnings for year-round coverage — commercial & residential.",
+    "description": "Fixed Canopy Awnings provide durable, permanent protection against sun, rain and UV. Available with PVC-coated fabric, acrylic fabrics, or polycarbonate cladding for robust, long-life coverage.",
+    "specs": [
+      "Projection 1.0–5.0 m; Width 1.5–20.0 m",
+      "Fabric: PVC-coated polyester 650–850 GSM (PVDF finish) or outdoor acrylic; polycarbonate 6–16 mm",
+      "Frame: Mild steel (IS 2062), stainless steel 304 or aluminium 6063 T6",
+      "Wind resistance up to 100–120 km/h; frame life 20+ years",
+      "Accessories: LED lighting, trims, side panels, gutters",
+      "Service life: Fabric 8–12 years; frame 20+ years"
+    ],
+    "images": ["/Images/fixed-canopy.jpg"],
+    "gallery": ["/Images/fixed-canopy.jpg"],
+    "catalogue": "/ProductsCatalogue/fixed-canopy.pdf"
+  },
+  {
+    "id": "pvc-resort-tent",
+    "title": "PVC Resort Tent",
+    "short": "Premium resort tent solution for eco-resorts, glamping & safari lodges.",
+    "description": "PVC Resort Tents combine modern aesthetics with robust engineering to deliver comfortable, weatherproof accommodation for resorts and glamping sites.",
+    "specs": [
+      "Standard size 6.0 m × 4.5 m × 3.5 m; optional veranda up to 2.0 m",
+      "Fabric: PVC-coated polyester 650–850 GSM; 100% waterproof; UV resistant",
+      "Frame: Hot-dip galvanized or powder-coated mild steel (IS 2062)",
+      "Wind rated to 120 km/h; optional snow load 75 kg/m²",
+      "Interior: Double liners, mesh windows, roll-up panels, AC provision",
+      "Service life: Fabric 10–12 years; frame 20+ years"
+    ],
+    "images": ["/Images/resort-tent.jpg"],
+    "gallery": ["/Images/resort-tent.jpg"],
+    "catalogue": "/ProductsCatalogue/resort-tent.pdf"
+  },
+  {
+    "id": "special-event-tent",
+    "title": "Special Event Tent",
+    "short": "Large-span tensile structures for weddings, festivals and corporate events.",
+    "description": "Special Event Tents are engineered for large gatherings — flexible spans, elegant finishes and modular configurations for 200–2000+ guests.",
+    "specs": [
+      "Clear spans 10–60 m; heights 6–12 m; modular lengths unlimited",
+      "Fabric: PVC-coated polyester 750–1100 GSM or PTFE membranes",
+      "Frame: Hot-dip galvanized mild steel or stainless steel",
+      "Wind resistance 120–150 km/h; snow load capacity 100 kg/m²",
+      "Service life: Fabric 12–20 years; frame 25+ years"
+    ],
+    "images": ["/Images/event-tent.jpg"],
+    "gallery": ["/Images/event-tent.jpg"],
+    "catalogue": "/ProductsCatalogue/event-tent.pdf"
+  },
+  {
+    "id": "product-event-tent",
+    "title": "Product Event Tent",
+    "short": "Versatile modular tents for exhibitions, launches and brand activations.",
+    "description": "Product Event Tents offer modularity, branding surfaces and quick assembly for trade shows and promotional events.",
+    "specs": [
+      "Span 6–20 m; modular extension possible",
+      "Fabric: PVC-coated polyester 650–850 GSM",
+      "Frame: Hot-dip galvanized MS steel or aluminium 6063 T6",
+      "Add-ons: Branding panels, LED screens, flooring, partitions",
+      "Service life: Fabric 8–12 years; frame 15–20 years"
+    ],
+    "images": ["/Images/product-event-tent.jpg"],
+    "gallery": ["/Images/product-event-tent.jpg"],
+    "catalogue": "/ProductsCatalogue/product-event-tent.pdf"
+  },
+  {
+    "id": "car-parking-tensile-shade",
+    "title": "Car Parking Tensile Shade Solutions",
+    "short": "Durable and elegant vehicle protection with high-performance membranes.",
+    "description": "Car Parking Tensile Shade Solutions use premium membranes and robust steel frames to protect vehicles from sun, rain and environmental exposure.",
+    "specs": [
+      "Single bay 2.5×5.0 m; double bay 5.0×5.0 m; modular bays",
+      "Fabric: PVC-coated polyester with PVDF finish or PTFE; 650–950 GSM",
+      "Frame: Hot-dip galvanized mild steel (IS 2062) or stainless steel 304/316",
+      "Wind resistance 120–150 km/h; snow load up to 100 kg/m²",
+      "Accessories: LED lighting, concealed gutters, solar options",
+      "Service life: Fabric 12–20+ years; frame 25+ years"
+    ],
+    "images": ["/Images/tensileshadesolutionsforcarparking.png"],
+    "gallery": ["/Images/tensileshadesolutionsforcarparking.png", "/Images/longspanstructuressportsvenuebackgroundpostsataraarea.png"],
+    "catalogue": "/ProductsCatalogue/car-parking.pdf"
+  },
+  {
+    "id": "tensile-banquet-marriage-hall",
+    "title": "Tensile Banquet & Marriage Hall",
+    "short": "Column-free large-span tensile halls for weddings and events.",
+    "description": "Large-span tensile banquet halls providing elegant, all-weather venues for weddings, exhibitions and large events.",
+    "specs": [
+      "Clear spans 20–80 m; length unlimited; heights 6–15 m",
+      "Fabric: PVC-coated polyester (750–1100 GSM) or PTFE",
+      "Frame: Hot-dip galvanized mild steel or stainless steel",
+      "Add-ons: Decorative lighting, acoustic liners, HVAC integration",
+      "Service life: Fabric 12–20 years; frame 25+ years"
+    ],
+    "images": ["/Images/banquet-hall.jpg"],
+    "gallery": ["/Images/banquet-hall.jpg"],
+    "catalogue": "/ProductsCatalogue/banquet-hall.pdf"
+  },
+  {
+    "id": "serge-ferrari-structures",
+    "title": "Tensile Membrane Structures (Serge Ferrari)",
+    "short": "Premium membrane solutions using Serge Ferrari fabrics for stadiums, facades & canopies.",
+    "description": "Serge Ferrari precontraint membranes offer long life, excellent mechanical performance and premium aesthetics for architecturally ambitious projects.",
+    "specs": [
+      "Span widths 5–100 m; unlimited lengths",
+      "Fabrics: Flexlight, Soltis, Stamoid, Frontside mesh (450–1200 GSM)",
+      "Tensile strength 4000–8000 N/5 cm; tear strength ≥400 N/5 cm",
+      "Service life: PVC-PVDF 12–15 years; PTFE 20+ years",
+      "Frame: Hot-dip galvanized MS or SS 304/316"
+    ],
+    "images": ["/Images/serge-ferrari.jpg"],
+    "gallery": ["/Images/serge-ferrari.jpg"],
+    "catalogue": "/ProductsCatalogue/serge-ferrari.pdf"
+  },
+  {
+    "id": "gazebo-tensile-structure",
+    "title": "Gazebo Tensile Structure",
+    "short": "Weather-resistant gazebo systems for gardens, resorts and poolside areas.",
+    "description": "Gazebo tensile structures combine functional shelter with sculptural form — ideal for villas, resorts and hospitality projects.",
+    "specs": [
+      "Spans 3–12 m; height 3–6 m; covered area 9–100 m²",
+      "Fabric: PVC-coated polyester 750–950 GSM or PTFE",
+      "Frame: Hot-dip galvanized mild steel or stainless steel",
+      "Add-ons: LED lighting, side curtains, flooring options",
+      "Service life: Fabric 12–15 years; frame 20–25 years"
+    ],
+    "images": ["/Images/eleganttensilegazebodesigns.png"],
+    "gallery": ["/Images/eleganttensilegazebodesigns.png","/Images/gazeboandoutdoorlounges.png"],
+    "catalogue": "/ProductsCatalogue/gazebo-catalogue.pdf"
+  },
+  {
+    "id": "tensile-swimming-pool-cover",
+    "title": "Tensile Swimming Pool Cover",
+    "short": "High-performance pool covers blending aesthetics and protection.",
+    "description": "Tensile pool covers protect pools from debris and solar exposure while enhancing the outdoor design.",
+    "specs": [
+      "Span up to 20 m; height clearance 3.0–6.0 m",
+      "Fabric: 650–950 GSM PVC-coated polyester or PTFE",
+      "Frame: Mild Steel, Stainless Steel 304, or Aluminium 6063 T6",
+      "Maintenance: Clean with mild soap & water; routine inspection recommended",
+      "Service life: Frame 20+ years; fabric 7–10 years"
+    ],
+    "images": ["/Images/pool-cover.jpg"],
+    "gallery": ["/Images/pool-cover.jpg"],
+    "catalogue": "/ProductsCatalogue/pool-cover.pdf"
+  },
+  {
+    "id": "premium-outdoor-furniture",
+    "title": "Premium Tensile Outdoor Furniture",
+    "short": "Ergonomic, weatherproof tensile furniture for resorts, hospitality and residential spaces.",
+    "description": "Outdoor furniture built with tensile membranes and lightweight frames for style and comfort.",
+    "specs": [
+      "Fabric: PVC-coated polyester / PTFE 650–950 GSM; UV resistant; fire-retardant",
+      "Frame: Powder-coated aluminium 6063 T6 / stainless steel 304",
+      "Options: Loungers, benches, daybeds, dining sets; LED-integrated options",
+      "Service life: Fabric 7–10 years; frame 15–20 years"
+    ],
+    "images": ["/Images/outdoor-furniture.jpg"],
+    "gallery": ["/Images/outdoor-furniture.jpg"],
+    "catalogue": "/ProductsCatalogue/outdoor-furniture.pdf"
+  },
+  {
+    "id": "polycarbonate-systems",
+    "title": "Architectural & Construction Polycarbonate Systems",
+    "short": "SUNGLAZE®, SUNPAL® & SUNLITE® polycarbonate roofing systems for architectural applications.",
+    "description": "Polycarbonate systems provide excellent light transmission, impact resistance, and thermal insulation for skylights, façades and roofing.",
+    "specs": [
+      "SUNGLAZE® solid: standing-seam, caulking-free",
+      "SUNPAL® multiwall: thermal insulation & impact resistance",
+      "SUNLITE® UV-protected multiwall: long-term clarity and UV stability",
+      "Applications: skylights, walkways, atriums, industrial roofing"
+    ],
+    "images": ["/Images/polycarbonate.jpg"],
+    "gallery": ["/Images/polycarbonate.jpg"],
+    "catalogue": "/ProductsCatalogue/polycarbonate.pdf"
+  }
+]
