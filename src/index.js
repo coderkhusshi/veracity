@@ -7,6 +7,8 @@ import Root from "./root";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "aos/dist/aos.css";
 import "./index.css";
+import "bootstrap/dist/js/bootstrap.bundle.min.js"; // needed for accordion/dropdown
+
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
